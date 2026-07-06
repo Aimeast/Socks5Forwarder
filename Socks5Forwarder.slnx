@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="Socks5Forwarder.Tests/Socks5Forwarder.Tests.csproj" />
   <Project Path="Socks5Forwarder/Socks5Forwarder.csproj" />
 </Solution>
